@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Search Command Center · MS New-Grad Toolkit</title>
+  <meta name="description" content="A focused job-search and recruiter-outreach toolkit for new-grad MS students: top roles, major employers, official application links, an outreach playbook, templates, and a personal contact tracker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">JS</div>
+        <div class="brand-text">
+          <strong>Command Center</strong>
+          <span>MS New-Grad Toolkit</span>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <button class="nav-item active" data-view="roles"><span class="nav-ico">🎯</span> Top 50 Roles</button>
+        <button class="nav-item" data-view="employers"><span class="nav-ico">🏢</span> Employers</button>
+        <button class="nav-item" data-view="resources"><span class="nav-ico">🔎</span> Job Boards</button>
+        <button class="nav-item" data-view="playbook"><span class="nav-ico">📖</span> Outreach Playbook</button>
+        <button class="nav-item" data-view="templates"><span class="nav-ico">✉️</span> Templates</button>
+        <button class="nav-item" data-view="tracker"><span class="nav-ico">📊</span> My Tracker</button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="ethics-card">
+          <strong>Outreach with integrity</strong>
+          <p>No scraped or fabricated emails. Find contacts the right way, personalize, and track them here.</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <div class="topbar-title">
+          <h1 id="viewTitle">Top 50 Roles</h1>
+          <p id="viewSub">The roles MS grads actually get hired into — with skills, pay ranges, and one-click search.</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="updated" id="updatedBadge"></span>
+          <button class="icon-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+        </div>
+      </header>
+
+      <section class="content" id="content"><!-- rendered by app.js --></section>
+
+      <footer class="footer">
+        <span id="footerNote"></span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
